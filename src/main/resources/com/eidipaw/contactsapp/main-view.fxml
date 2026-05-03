@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Text?>
+<VBox spacing="20.0" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.eidipaw.contactsapp.MainController">
+    <padding>
+        <Insets bottom="20" left="20.0" right="20.0" top="20.0"/>
+    </padding>
+
+    <HBox spacing="20.0">
+        <ListView fx:id="ContactsListView" maxWidth="320" maxHeight="240"/>
+        <VBox>
+            <Label fx:id="ContactNameText"
+                   style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+            <Label fx:id="ContactPhoneText"/>
+
+            <Button text="Delete" onAction="#onDeleteContact" fx:id="DeleteButton" />
+
+            <Label fx:id="StatusText" text="       No contacts selected..." alignment="CENTER"  />
+        </VBox>
+    </HBox>
+    <HBox spacing="8.0" alignment="CENTER">
+
+    <VBox spacing="8.0">
+    <HBox>
+        <Label text="First Name " minWidth="128"/>
+        <TextField fx:id="ContactFName" />
+    </HBox>
+    <HBox>
+        <Label text="Last Name " minWidth="128"/>
+        <TextField fx:id="ContactLName" />
+    </HBox>
+
+    <HBox>
+        <Label text="Phone Number " minWidth="128"/>
+        <TextField fx:id="ContactPhone"/>
+    </HBox>
+    </VBox>
+
+    <Button text="Add Contact" onAction="#onAddContact" minWidth="92" minHeight="92"/>
+    </HBox>
+</VBox>
